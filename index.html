@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+  <div class="min-h-screen bg-linear-to-br from-blue-500 to-purple-600 flex items-center justify-center p-4">
+    <div class="bg-white rounded-lg shadow-2xl p-8 w-full max-w-md">
+
+      <h1 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+        Currency Converter
+      </h1>
+
+      <div class="space-y-4">
+
+        <div class="dropdown">
+          <label class="block text-sm font-medium text-gray-700 mb-2">
+            From
+          </label>
+          <select
+            id="fromCurrency"
+            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">
+            Amount
+          </label>
+          <input
+            type="number"
+            id="amount"
+            placeholder="Enter amount"
+            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <div class="dropdown">
+          <label class="block text-sm font-medium text-gray-700 mb-2">
+            To
+          </label>
+          <select
+            id="toCurrency"
+            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+          </select>
+        </div>
+
+        <button
+          id="convertBtn"
+          class="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg transition duration-200">
+          Convert
+        </button>
+
+        <div class="bg-gray-100 rounded-lg p-4 text-center">
+          <p class="text-gray-600 text-sm mb-1">Result</p>
+          <p id="result" class="text-2xl font-bold text-gray-800">0.00</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- IMPORTANT: Load codes.js FIRST -->
+  <script src="codes.js"></script>
+
+  <!-- script.js uses countryList -->
+  <script src="script.js"></script>
+</body>
+</html>
